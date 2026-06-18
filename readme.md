@@ -95,7 +95,7 @@ For academic and non-commercial use only.
 Thank you for using this dataset and environment guide.  
 If you have any questions, suggestions, or collaboration requests, please feel free to contact us:
 
-- **Author:** TPFD-Net: Transformer-based Path Fusion Fetector Network for teabud detection
+- **Author:** TPFD-Net: A Transformer-based path fusion detector network for tea bud detection
 - **Email:** [hlhcmp@gmail.com]
 
 We appreciate your feedback and contribution to improving tea bud recognition research.
